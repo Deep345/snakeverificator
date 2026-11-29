@@ -11,7 +11,7 @@ for letter in snake:
     elif letter == "l":
         direction -=1
     elif letter !="r" and letter != "l" and letter != "s":
-        print("MISINPUT")
+        print("Please enter either 'l' or 'r'")
         validity = False
         break
     
